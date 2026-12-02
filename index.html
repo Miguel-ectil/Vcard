@@ -1,57 +1,142 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Miguel Ectil - Desenvolvedor Web</title>
+    <title>Miguel Ectil — Desenvolvedor Full Stack Pleno II</title>
+    <meta name="description" content="Miguel Ectil, desenvolvedor Full Stack em São Paulo. Python, React, JavaScript, APIs, automação de processos e soluções com inteligência artificial.">
+    <meta name="author" content="Miguel Ectil">
+    <meta name="theme-color" content="#0b0d12">
+    <meta name="color-scheme" content="dark light">
+    <link rel="canonical" href="https://ectil.vercel.app/">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Miguel Ectil — Desenvolvedor Full Stack Pleno II">
+    <meta property="og:description" content="Python, React, JavaScript, APIs, automação e IA. Cartão de apresentação profissional.">
+    <meta property="og:image" content="assets/images/mwen.jpeg">
+    <meta property="og:locale" content="pt_BR">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0d12'/%3E%3Cpath d='M18 46V18h6l8 14 8-14h6v28h-6V29l-8 13-8-13v17z' fill='%238b8dff'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
     <link rel="stylesheet" href="style.css">
+    <script>
+        try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
 </head>
 
 <body>
-    <div class="vcard">
-        <div class="avatar">
-            <img src="assets/images/mwen.jpeg" alt="Miguel Ectil">
+    <a class="skip" href="#contato">Ir para contato</a>
+    <div class="glow" aria-hidden="true"></div>
+
+    <main class="card">
+        <div class="toolbar">
+            <span class="mono">&lt;miguel.ectil /&gt;</span>
+            <div class="toolbar-actions">
+                <button class="icon-btn" id="share" type="button" aria-label="Compartilhar cartão" title="Compartilhar">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+                </button>
+                <button class="icon-btn" id="theme" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+                </button>
+            </div>
         </div>
 
-        <h1>Miguel Ectil</h1>
-        <p class="title">💻 FullStack Developer | Pleno</p>
-        
-        <p class="description">
-            Especialista em React, Next.js, TypeScript & Python entre outros.
-            Criando experiências digitais que impressionam e resultados que impactam.
-        </p>
+        <header class="hero reveal">
+            <div class="avatar">
+                <img src="assets/images/mwen.jpeg" alt="Foto de Miguel Ectil" width="600" height="800" fetchpriority="high">
+            </div>
+            <div class="hero-info">
+                <h1>Miguel<br>Ectil</h1>
+                <p class="role">Desenvolvedor Full Stack Pleno II</p>
+                <ul class="chips" aria-label="Principais tecnologias">
+                    <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="16" height="16">Python</li>
+                    <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" width="16" height="16">React</li>
+                    <li><img class="invert-dark" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" alt="" width="16" height="16">Next.js</li>
+                    <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="" width="16" height="16">TypeScript</li>
+                </ul>
+                <p class="lead">Desenvolvo aplicações web, APIs, automações e soluções com IA, do banco de dados à interface.</p>
+                <div class="cta">
+                    <a class="btn primary" href="https://wa.me/5511914848679" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+                        WhatsApp
+                    </a>
+                    <a class="btn" href="https://ectil.vercel.app/" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>
+                        Portfólio
+                    </a>
+                </div>
+            </div>
+        </header>
 
-        <a href="https://ectil.vercel.app/" class="portfolio-btn" target="_blank">
-            🌐 Ver Portfólio
-        </a>
+        <section class="reveal" aria-labelledby="sobre">
+            <h2 id="sobre"><span>01</span> Sobre mim</h2>
+            <p class="about">
+                Desenvolvedor de software com atuação full stack, focado em transformar processos manuais em
+                sistemas confiáveis. Construo interfaces com React, serviços e integrações com Python e
+                JavaScript, e uso agentes de IA quando resolvem um problema real.
+            </p>
+        </section>
 
-        <div class="contact-icons">
-        <a href="https://instagram.com/ectil_miguel" class="icon" target="_blank">
-            📱
-            <span>Instagram</span>
-        </a>
-            <a href="https://wa.me/5511914848679" class="icon">
-                💬
-                <span>WhatsApp</span>
-            </a>
+        <!-- <section class="reveal" aria-labelledby="tech">
+            <h2 id="tech"><span>02</span> Stack tecnológica</h2>
+            <ul class="tech-grid">
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="28" height="28" loading="lazy">Python</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" width="28" height="28" loading="lazy">React</li>
+                <li><img class="invert-dark" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" alt="" width="28" height="28" loading="lazy">Next.js</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="" width="28" height="28" loading="lazy">TypeScript</li>
+                <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="28" height="28" loading="lazy">JavaScript</li>
+            </ul>
+            <p class="areas">APIs e integrações · Automação de processos · Agentes de IA · Banco de dados e arquitetura</p>
+        </section> -->
 
-            <a href="mailto:ectilmiguel@gmail.com" class="icon">
-                📧
-                <span>Email</span>
-            </a>
+        <section class="reveal" id="contato" aria-labelledby="contato-h">
+            <h2 id="contato-h"><span>03</span> Contato</h2>
+            <ul class="contacts">
+                <li>
+                    <a href="https://wa.me/5511914848679" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+                        <span><b>WhatsApp</b><small>+55 11 91484-8679</small></span>
+                    </a>
+                </li>
+                <li class="with-action">
+                    <a href="mailto:ectilmiguel@gmail.com" id="email-link">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                        <span><b>E-mail</b><small>ectilmiguel@gmail.com</small></span>
+                    </a>
+                    <button class="copy" id="copy-email" type="button" aria-label="Copiar e-mail">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                        <span>Copiar</span>
+                    </button>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/in/miguel-ectil" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2.5 2.5 0 0 1 5 0v3"/></svg>
+                        <span><b>LinkedIn</b><small>/in/miguel-ectil</small></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/Miguel-ectil" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+                        <span><b>GitHub</b><small>/Miguel-ectil</small></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://instagram.com/ectilmiguel" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/></svg>
+                        <span><b>Instagram</b><small>@ectil_miguel</small></span>
+                    </a>
+                </li>
+            </ul>
+        </section>
 
-            <a href="https://www.linkedin.com/in/miguel-ectil" class="icon" target="_blank">
-                💼
-                <span>LinkedIn</span>
-            </a>
-        </div>
+        <footer>© <span id="year">2026</span> Miguel Ectil</footer>
+    </main>
 
-        <div class="location">
-            📍 São Paulo, SP
-        </div>
-    </div>
-
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <script src="script.js"></script>
 </body>
 
